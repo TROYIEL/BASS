@@ -1,0 +1,6 @@
+{
+  "name": "Bugema Adventist Secondary School",
+  "description": "Official portal and website for Bugema Adventist Secondary School featuring admissions, academics, boarding, news, events, downloads, and admin CMS.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
